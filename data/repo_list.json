@@ -93,12 +93,12 @@
         }
     },
     "irori": {
-    "repo": "https://packages.irori.app/apt",
-    "path": {
-        "amd64": "dists/stable/main/binary-amd64/Packages",
-        "arm64": "dists/stable/main/binary-arm64/Packages"
+        "repo": "https://packages.irori.app/apt/",
+        "path": {
+            "amd64": "dists/stable/main/binary-amd64/Packages",
+            "arm64": "dists/stable/main/binary-arm64/Packages"
         }
-    }
+    },
     "lutris": {
         "repo": "https://download.opensuse.org/repositories/home:/strycore/Debian_12/",
         "path": {
