@@ -79,7 +79,6 @@
 | gitea | [Gitea](https://gitlab.com/packaging/gitea)（[镜像](https://mirrors.ustc.edu.cn/help/packaging-gitea.html)） | ✅ | ✅ |
 | google-chrome-stable<br />google-chrome-beta<br />google-chrome-unstable | Google Chrome | ✅ | ✅ |
 | google-earth-pro-stable<br />google-earth-ec-stable | Google Earth | ✅ | |
-| irori | [irori](https://packages.irori.app/) | ✅ | ✅ |
 | lutris | [Lutris](https://lutris.net/downloads) | ✅ | ✅ |
 | microsoft-edge-stable<br />microsoft-edge-beta<br />microsoft-edge-dev | Microsoft Edge | ✅ | |
 | opera-stable<br />opera-beta<br />opera-developer | [Opera](https://deb.opera.com/manual.html) | ✅ | |
